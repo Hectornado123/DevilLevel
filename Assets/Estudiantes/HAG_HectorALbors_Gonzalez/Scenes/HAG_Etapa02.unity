@@ -1030,7 +1030,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 52b0d4cdb3bd8e743b4f79a4d7067bf9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EjemploTrigger
-  nivel: HAG_Etapa02
+  nivel: HAG_Etapa03
 --- !u!212 &2057289897
 SpriteRenderer:
   serializedVersion: 2
