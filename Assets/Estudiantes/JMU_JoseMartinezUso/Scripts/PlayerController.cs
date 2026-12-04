@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
 {
     public Rigidbody2D rb;
-    
+    public AudioSource dsound;
     public float speed;
     public float jumpingSpeed;
     public GameObject groundCheck;
@@ -32,6 +32,7 @@ public class PlayerController : MonoBehaviour
         {
 
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpingSpeed);
+            dsound.Play();
         }
     }
 

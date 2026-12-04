@@ -17,6 +17,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Estudiantes/HAG_HectorALbors_Gonzalez/Scenes/HAG_Etapa03.unity
     guid: cacff367f092b2b4ba2fdba159cc424a
+  - enabled: 1
+    path: Assets/Estudiantes/HAG_HectorALbors_Gonzalez/Scenes/HAG_Etapa04.unity
+    guid: d86b4f9fc9017cf41b6ba5136244d875
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
